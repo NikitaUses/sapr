@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+mkdir  -p results
+g++ -std=c++17 -O2 lab.cpp -o results/coons
+cd results
+./coons && xdg-open coons.svg
+cd ..
